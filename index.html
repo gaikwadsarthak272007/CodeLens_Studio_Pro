@@ -2553,7 +2553,8 @@ html[data-theme="daylight"] .cl-reference-tool .glass-panel { background: #0f172
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" />
-<style id="cl-redesign">
+<style id="cl-studio-style">
+/* ---- cl-redesign ---- */
 :root{--cl-bg:var(--bg);--cl-accent:var(--g1);--g1:var(--g1);--g2:var(--g2);--g3:var(--g3);--grad:linear-gradient(120deg,var(--g1),var(--g2) 55%,var(--g3));--glass:rgba(17,24,45,.62);--edge:rgba(148,163,255,.16)}
 body{font-family:'Plus Jakarta Sans',Inter,system-ui,sans-serif!important;background:var(--bg)!important}
 code,pre,.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
@@ -2686,8 +2687,7 @@ input[type=range]{accent-color:var(--g1)}
 @media(max-width:750px){.cl-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cl-hero h1{font-size:40px!important}.cl-nav{padding:2px}}
 @media(max-width:440px){.cl-showcase-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.cl-rv{opacity:1;translate:none}.cl-orbs i,.cl-hero-art,.cl-primary::after,.vz *{animation:none!important}.cl-hero-art svg path{stroke-dashoffset:0}}
-</style>
-<style id="cl-themes">
+/* ---- cl-themes ---- */
 :root{--g1:#22d3ee;--g2:#818cf8;--g3:#e879f9;--bg:#060913;--panel:#080d22;--glass:rgba(17,24,45,.62);--grad:linear-gradient(120deg,var(--g1),var(--g2) 55%,var(--g3));--edge:color-mix(in srgb,var(--g2) 24%,transparent);--mesh:radial-gradient(1200px 700px at 12% -10%,#1b2a6b55,transparent 60%),radial-gradient(900px 600px at 95% 10%,#6b21a844,transparent 60%),radial-gradient(900px 600px at 50% 110%,#0e749044,transparent 60%);--pat:radial-gradient(color-mix(in srgb,var(--g2) 14%,transparent) 1px,transparent 1px);--patsize:30px 30px}
 html[data-clt=sunset]{--g1:#fb923c;--g2:#f43f5e;--g3:#c026d3;--bg:#12060c;--panel:#1a0a15;--glass:rgba(40,14,28,.62);--mesh:radial-gradient(1100px 700px at 80% -10%,#f9731633,transparent 60%),radial-gradient(900px 600px at 0% 20%,#be123c33,transparent 60%),radial-gradient(1000px 600px at 50% 115%,#a21caf44,transparent 60%)}
 html[data-clt=matrix]{--g1:#4ade80;--g2:#22d3ee;--g3:#a3e635;--bg:#03100a;--panel:#061a10;--glass:rgba(8,32,20,.6);--mesh:radial-gradient(1000px 600px at 10% -10%,#16a34a2e,transparent 60%),radial-gradient(900px 600px at 100% 100%,#0891b22e,transparent 60%);--pat:linear-gradient(color-mix(in srgb,var(--g1) 9%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--g1) 9%,transparent) 1px,transparent 1px);--patsize:36px 36px}
@@ -2717,8 +2717,7 @@ body.cl-noorbs .cl-orbs{display:none}
 .cl-tg input:checked{background:var(--grad)!important}.cl-tg input:checked::after{left:19px}
 #clToast{position:fixed;left:50%;bottom:26px;translate:-50% 30px;opacity:0;z-index:170;background:var(--grad);color:#06101f;font:800 13px 'Plus Jakarta Sans',sans-serif;padding:11px 20px;border-radius:99px;box-shadow:0 12px 40px #0008;transition:.4s;pointer-events:none}
 #clToast.on{opacity:1;translate:-50% 0}
-</style>
-<style id="cl-compat">
+/* ---- cl-compat ---- */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%;color-scheme:dark}
 body{font-family:'Plus Jakarta Sans','Segoe UI',Roboto,'Helvetica Neue',system-ui,sans-serif!important;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 /* header layout: nothing floats over content any more */
@@ -2771,22 +2770,8 @@ body{font-family:'Plus Jakarta Sans','Segoe UI',Roboto,'Helvetica Neue',system-u
 @supports not ((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){.cl-top{background:#080c1a!important}:root{--glass:rgba(14,20,42,.94)}#clThemePanel{background:#0a1022!important}}
 @supports not (translate:0 0){.cl-rv{opacity:1}}
 @media(forced-colors:active){.cl-primary,#clThemeBtn,.cl-nav a[aria-current=page]{forced-color-adjust:none}}
-</style>
-<style id="cl-themeicon">
-#clThemeBtn{width:auto!important;min-width:44px;height:44px!important;padding:0 14px!important;gap:8px;display:inline-flex!important;align-items:center;justify-content:center;border-radius:13px!important;background:var(--glass)!important;color:#e8edff!important;border:1px solid var(--edge)!important;box-shadow:inset 0 1px 0 #ffffff14!important;font:700 12px/1 'Plus Jakarta Sans','Segoe UI',Roboto,sans-serif!important;letter-spacing:.2px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;transition:.25s!important}
-#clThemeBtn:hover{border-color:var(--g1)!important;background:color-mix(in srgb,var(--g1) 12%,var(--glass))!important;box-shadow:0 6px 22px color-mix(in srgb,var(--g1) 30%,transparent)!important;transform:translateY(-1px)!important}
-#clThemeBtn svg{width:22px;height:22px;flex:none;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
-#clThemeBtn:hover svg,#clThemeBtn[aria-expanded=true] svg{transform:rotate(-18deg) scale(1.1)}
-#clThemeBtn .ct-dot{width:9px;height:9px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 2px #ffffff22,0 0 10px var(--g1);flex:none}
-#clThemeBtn[aria-expanded=true]{background:var(--grad)!important;color:#06101f!important;border-color:transparent!important}
-#clThemeBtn[aria-expanded=true] .ct-dot{box-shadow:0 0 0 2px #06101f55;background:#06101f}
-#clThemeBtn::after{display:none!important}
-@media(max-width:1000px){#clThemeBtn .ct-lbl{display:none}#clThemeBtn{padding:0 11px!important;gap:6px}}
-@media(max-width:430px){#clThemeBtn .ct-dot{display:none}#clThemeBtn{padding:0!important;width:42px!important}}
-#clThemePanel h5{display:flex;align-items:center;gap:8px}#clThemePanel h5 svg{width:20px;height:20px}
-</style>
-<style id="cl-themefix">
-body>#clThemeBtn{display:none!important}
+/* ---- cl-themefix ---- */
+
 .cl-nav-actions{gap:8px!important;align-items:center;position:relative;z-index:2}
 .cl-nav-actions .cl-nav-chip,.cl-nav-actions .cl-progress-pill{height:44px!important;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border-radius:13px!important;background:var(--glass)!important;border:1px solid var(--edge)!important;color:#e8edff!important;font:700 12px/1 'Plus Jakarta Sans','Segoe UI',Roboto,sans-serif;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:.25s}
 .cl-nav-actions .cl-nav-chip:hover,.cl-nav-actions .cl-progress-pill:hover{border-color:var(--g1)!important;transform:translateY(-1px)}
@@ -2799,12 +2784,67 @@ body>#clThemeBtn{display:none!important}
  .cl-nav-actions{gap:6px!important}.cl-nav-actions .cl-nav-chip kbd,.cl-nav-actions .cl-progress-pill #clNavProgressText{display:none}
  .cl-nav-actions .cl-nav-chip{width:42px;padding:0;justify-content:center}
 }
-</style>
-<style id="cl-themefix2">
+/* ---- cl-themeicon ---- */
+#clThemeBtn{width:auto!important;min-width:44px;height:44px!important;padding:0 14px!important;gap:8px;display:inline-flex!important;align-items:center;justify-content:center;border-radius:13px!important;background:var(--glass)!important;color:#e8edff!important;border:1px solid var(--edge)!important;box-shadow:inset 0 1px 0 #ffffff14!important;font:700 12px/1 'Plus Jakarta Sans','Segoe UI',Roboto,sans-serif!important;letter-spacing:.2px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);cursor:pointer;transition:.25s!important}
+#clThemeBtn:hover{border-color:var(--g1)!important;background:color-mix(in srgb,var(--g1) 12%,var(--glass))!important;box-shadow:0 6px 22px color-mix(in srgb,var(--g1) 30%,transparent)!important;transform:translateY(-1px)!important}
+#clThemeBtn svg{width:22px;height:22px;flex:none;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+#clThemeBtn:hover svg,#clThemeBtn[aria-expanded=true] svg{transform:rotate(-18deg) scale(1.1)}
+#clThemeBtn .ct-dot{width:9px;height:9px;border-radius:50%;background:var(--grad);box-shadow:0 0 0 2px #ffffff22,0 0 10px var(--g1);flex:none}
+#clThemeBtn[aria-expanded=true]{background:var(--grad)!important;color:#06101f!important;border-color:transparent!important}
+#clThemeBtn[aria-expanded=true] .ct-dot{box-shadow:0 0 0 2px #06101f55;background:#06101f}
+#clThemeBtn::after{display:none!important}
+@media(max-width:1000px){#clThemeBtn .ct-lbl{display:none}#clThemeBtn{padding:0 11px!important;gap:6px}}
+@media(max-width:430px){#clThemeBtn .ct-dot{display:none}#clThemeBtn{padding:0!important;width:42px!important}}
+#clThemePanel h5{display:flex;align-items:center;gap:8px}#clThemePanel h5 svg{width:20px;height:20px}
+/* ---- cl-themefix2 ---- */
 .cl-nav-actions #clThemeBtn.cl-off,.cl-top>#clThemeBtn.cl-off{display:none!important}
+/* ---- final fixes ---- */
+.cl-nav-glider,.cl-nav a[aria-current=page]{background:var(--grad)!important}
+#playBtn,#extraPlay,#miniPlay,#extraRun,#miniRun,#stepBadge,[class~="bg-sky-400"]{background:var(--grad)!important;color:#06101f!important;border-color:transparent!important}
+[class~="bg-gradient-to-r"]{background-image:linear-gradient(to right,var(--g1),var(--g2))!important}[class~="bg-gradient-to-br"]{background-image:linear-gradient(to bottom right,var(--g1),var(--g2))!important}[class~="bg-gradient-to-t"]{background-image:linear-gradient(to top,var(--g2),var(--g1))!important}
+.cl-hero-art svg path{stroke:color-mix(in srgb,var(--g2) 75%,#0000)!important}
+.cl-hero-art svg circle{stroke:var(--g2)!important}
+.cl-art-heading,.cl-art-caption{color:var(--g2)!important}.cl-art-result code{color:var(--g1)!important}.cl-art-result{border-color:var(--edge)!important}
+.cl-swatches{display:flex;align-items:center;gap:8px;margin:14px 6px 4px;padding-top:12px;border-top:1px solid var(--edge)}
+.cl-swatches>span{font-size:10px;letter-spacing:1.2px;color:#8d9bc2;margin-right:auto;text-transform:uppercase}
+.cl-sw{width:26px;height:26px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0;transition:.2s;box-shadow:0 0 0 1px #ffffff2a}
+.cl-sw:hover{transform:scale(1.15)}.cl-sw[aria-pressed=true]{border-color:#fff;box-shadow:0 0 12px var(--g1)}
+.cl-top{justify-content:flex-start}.cl-nav-actions{margin-left:auto!important}.cl-top .cl-nav{margin-left:auto}.cl-top .cl-nav+.cl-nav-actions{margin-left:0!important}
+#clThemePanel :focus-visible{outline:2px solid var(--g1);outline-offset:2px}
+.cl-ts-grid{grid-template-columns:repeat(2,1fr)}
+@media(pointer:coarse){
+ :root{--glass:rgba(14,18,34,.9)}
+ .cl-top,.cl-pathbar,.cl-reading,.vz,.cl-course,#sgSidebar,.glass-panel,#labHeader>div,.cl-nav-actions>*,#clThemePanel{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+ .cl-tg{min-height:48px}.cl-tg input{width:50px;height:30px}.cl-tg input::after{width:22px;height:22px;top:4px;left:4px}.cl-tg input:checked::after{left:24px}
+ #clTR{min-height:44px;padding:0 16px!important}.cl-sw{width:34px;height:34px}
+ .cl-practice-card a,.cl-back,.sg-lab-heading a,.cl-footer a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media(max-width:750px){#extraLab svg,#miniLab svg,.edu-studio-canvas svg{max-width:100%!important;height:auto}.edu-studio-canvas,#extraLab,#miniLab{overflow-x:auto;max-width:100%}}
+#clBg{opacity:.6}
+/* Daylight (light) theme */
+html[data-clt=daylight]{--g1:#0ea5e9;--g2:#6366f1;--g3:#d946ef;--bg:#09090b;--panel:#111114;--glass:rgba(24,24,28,.7);--mesh:radial-gradient(1000px 600px at 50% -10%,#ffffff14,transparent 60%);filter:invert(.93) hue-rotate(180deg);background:#fff}
+html[data-clt=daylight] :is(#visualStage,.cl-hero-art,.vz-stage,.cl-course-icon,.cl-brandmark,.cl-practice-card,.cl-lesson-diagram,.cl-subtype-diagram,#clBg,.cl-sw,.cl-ts i,#clThemeBtn .ct-dot,.cl-orbs,.edu-studio-canvas,pre,img,video){filter:invert(1) hue-rotate(180deg)}
+html[data-clt=daylight] #clBg,html[data-clt=daylight] .cl-orbs{display:none}
+
+html[data-clt=daylight] :is(.cl-primary,.cl-nav a[aria-current=page],#stepBadge,#playBtn,#extraPlay,#miniPlay,#extraRun,#miniRun,.cl-chapters button[aria-current=page],.cl-lesson-bottom button:hover,#clThemeBtn[aria-expanded=true],.cl-path-icon,[class~="bg-sky-400"],[class~="bg-gradient-to-r"]:not([class~="bg-clip-text"])){color:#f8fafc!important}
+/* performance: blur only on the small header + theme panel (full-page blur dropped lab speed from 60 to 19 fps) */
+*,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.cl-top.cl-top,#clThemePanel#clThemePanel{-webkit-backdrop-filter:blur(14px)!important;backdrop-filter:blur(14px)!important}
+:root{--glass:rgba(14,19,38,.82)}
+html[data-clt=graphite]{--glass:rgba(22,22,26,.86)}html[data-clt=sunset]{--glass:rgba(36,14,26,.84)}html[data-clt=matrix]{--glass:rgba(7,28,18,.84)}html[data-clt=ocean]{--glass:rgba(6,28,50,.84)}
+/* performance: no repaint-heavy animations on the home page */
+.cl-hero-art{animation:none!important}
+.cl-hero h1 span{animation:none!important}
+.cl-primary::after{animation-duration:7s!important}
+@keyframes vn{0%,14%{fill:var(--vz);stroke:#fff;transform:scale(1.25)}28%,100%{fill:#101a40;stroke:#6f7fff;transform:none}}
+@keyframes trav{0%,2%{fill:#111a3d;stroke:var(--g2);transform:scale(1)}6%,12%{fill:var(--g1);stroke:#fff;transform:scale(1.18)}18%,100%{fill:#111a3d;stroke:var(--g2);transform:scale(1)}}
+@keyframes cell{0%,16%{background:var(--vz);color:#04101a;transform:translateY(-6px)}26%,100%{background:#101a40;color:#dbe4ff;transform:none}}
+@media print{html[data-clt=daylight]{filter:none}}
+
 </style>
 <style id="cl-boot-guard">
 html{background:var(--bg,#09090b)}
+html[data-clt=daylight]{background:#f4f4f6}
 html.cl-booting body{opacity:0!important;pointer-events:none!important}
 </style>
 <noscript><style>html.cl-booting body{opacity:1!important;pointer-events:auto!important}</style></noscript>
@@ -2812,7 +2852,7 @@ html.cl-booting body{opacity:0!important;pointer-events:none!important}
 (function(){
   var R=document.documentElement;
   R.classList.add('cl-booting');
-  var BG={aurora:'#060913',sunset:'#12060c',matrix:'#03100a',ocean:'#031120',graphite:'#09090b'};
+  var BG={aurora:'#060913',sunset:'#12060c',matrix:'#03100a',ocean:'#031120',graphite:'#09090b',daylight:'#09090b'};
   var t='graphite';
   try{
     var s=JSON.parse(localStorage.getItem('cl.fx.v3')||'{}');
@@ -7697,7 +7737,8 @@ const clRenderWithTypes=clRenderLesson;clRenderLesson=function(key,keep=false){c
 })();
 </script>
 
-<script id="cl-redesign-fx">
+<script id="cl-studio-js">
+/* ---- cl-redesign-fx ---- */
 (function(){
 const D=document,B=D.body;
 const bar=D.createElement('div');bar.id='clFxBar';B.appendChild(bar);
@@ -7716,19 +7757,17 @@ function showcase(){return `<section class="cl-showcase"><span class="cl-kicker"
 function scan(){
  const hp=D.getElementById('homePage');
  if(hp){const pb=hp.querySelector('.cl-pathbar');if(pb&&!hp.querySelector('.cl-showcase'))pb.insertAdjacentHTML('afterend',showcase())}
- D.querySelectorAll('.cl-hero>div:first-child,.cl-hero-art,.cl-pathbar,.cl-showcase,.cl-section-heading,.cl-course,.cl-practice-card,.cl-reading,.cl-footer,.vz').forEach((el,i)=>{if(el.dataset.rv||!io)return;el.dataset.rv=1;if(D.documentElement.classList.contains('cl-booting')&&el.getBoundingClientRect().top<innerHeight){el.dataset.rv=1;return;}let d=0;if(el.classList.contains('cl-course')||el.classList.contains('vz'))d=(Array.prototype.indexOf.call(el.parentNode.children,el)%5)*.07;el.style.setProperty('--rvd',d+'s');el.classList.add('cl-rv');io.observe(el)});
+ D.querySelectorAll('.cl-hero>div:first-child,.cl-hero-art,.cl-pathbar,.cl-showcase,.cl-section-heading,.cl-course,.cl-practice-card,.cl-reading,.cl-footer,.vz').forEach((el,i)=>{if(el.dataset.rv||!io)return;el.dataset.rv=1;if(D.documentElement.classList.contains('cl-booting')&&el.getBoundingClientRect().top<innerHeight){return;}let d=0;if(el.classList.contains('cl-course')||el.classList.contains('vz'))d=(Array.prototype.indexOf.call(el.parentNode.children,el)%5)*.07;el.style.setProperty('--rvd',d+'s');el.classList.add('cl-rv');io.observe(el)});
 }
 const mo=new MutationObserver(()=>{mo.disconnect();scan();attach()});
 function attach(){['homePage','clStudy'].forEach(id=>{const n=D.getElementById(id);if(n)mo.observe(n,{childList:true,subtree:false})})}
 scan();attach();
 setTimeout(()=>D.querySelectorAll('.cl-rv').forEach(e=>e.classList.add('cl-in')),3500);
 })();
-</script>
-
-<script id="cl-themes-fx">
+/* ---- cl-themes-fx ---- */
 (function(){
 const D=document,R=D.documentElement;
-const T=[['aurora','Aurora','Cyan · Indigo · Pink','net',['#22d3ee','#818cf8','#e879f9']],['sunset','Sunset Ember','Rising embers','ember',['#fb923c','#f43f5e','#c026d3']],['matrix','Matrix Code','Falling binary','rain',['#4ade80','#22d3ee','#a3e635']],['ocean','Deep Ocean','Drifting bubbles','bubble',['#38bdf8','#2dd4bf','#60a5fa']],['graphite','Graphite','Calm network','net',['#f1f5f9','#94a3b8','#cbd5e1']]];
+const T=[['aurora','Aurora','Cyan · Indigo · Pink','net',['#22d3ee','#818cf8','#e879f9']],['sunset','Sunset Ember','Rising embers','ember',['#fb923c','#f43f5e','#c026d3']],['matrix','Matrix Code','Falling binary','rain',['#4ade80','#22d3ee','#a3e635']],['ocean','Deep Ocean','Drifting bubbles','bubble',['#38bdf8','#2dd4bf','#60a5fa']],['graphite','Graphite','Calm network','net',['#f1f5f9','#94a3b8','#cbd5e1']],['daylight','Daylight','Light mode','net',['#0ea5e9','#6366f1','#d946ef']]];
 let S={t:'graphite',anim:true,orbs:false};
 try{Object.assign(S,JSON.parse(localStorage.getItem('cl.fx.v3')||'{}'))}catch(e){}
 if(!T.some(x=>x[0]===S.t))S.t='aurora';
@@ -7737,22 +7776,22 @@ const cv=D.createElement('canvas');cv.id='clBg';cv.setAttribute('aria-hidden','t
 const x=cv.getContext('2d');let W,H,P=[],mx=-999,my=-999,mode='net',running=false;
 const css=n=>getComputedStyle(R).getPropertyValue(n).trim()||'#22d3ee';
 function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;x.setTransform(d,0,0,d,0,0);init()}
-function init(){const n=mode==='rain'?Math.floor(W/22):W<700?32:68;P=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:mode==='rain'?1.2+Math.random()*2.2:mode==='net'?(Math.random()-.5)*.5:-(.3+Math.random()*1.1),r:1+Math.random()*2.6,p:Math.random()*6.28,c:i%3}))}
+function init(){const n=mode==='rain'?Math.floor(W/22):W<700?20:44;P=Array.from({length:n},(_,i)=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:mode==='rain'?1.2+Math.random()*2.2:mode==='net'?(Math.random()-.5)*.5:-(.3+Math.random()*1.1),r:1+Math.random()*2.6,p:Math.random()*6.28,c:i%3}))}
 const CH='01{}<>/=+;[]';
-function frame(t){if(!running)return;requestAnimationFrame(frame);x.clearRect(0,0,W,H);const cols=[css('--g1'),css('--g2'),css('--g3')];
+function frame(t){if(!running)return;requestAnimationFrame(frame);if(t-(window.__lt||0)<33)return;window.__lt=t;x.clearRect(0,0,W,H);const cols=[css('--g1'),css('--g2'),css('--g3')];
 if(mode==='rain'){x.font='14px JetBrains Mono,monospace';P.forEach((p,i)=>{p.y+=p.vy;if(p.y-130>H){p.y=-20;p.vy=1.2+Math.random()*2.2}const px=i*22+6;for(let k=0;k<9;k++){x.globalAlpha=(1-k/9)*.4;x.fillStyle=cols[p.c];x.fillText(CH[(i*7+k+(p.y/22|0))%CH.length],px,p.y-k*16)}});x.globalAlpha=1;return}
 P.forEach(p=>{p.p+=.02;p.x+=p.vx+(mode==='ember'?Math.sin(p.p)*.4:0);p.y+=p.vy;if(mode==='net'){if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}else{if(p.y<-10){p.y=H+10;p.x=Math.random()*W}if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10}
 x.beginPath();x.arc(p.x,p.y,mode==='bubble'?p.r*3:p.r,0,6.28);if(mode==='bubble'){x.strokeStyle=cols[p.c];x.globalAlpha=.35;x.lineWidth=1.2;x.stroke()}else{x.fillStyle=cols[p.c];x.globalAlpha=mode==='ember'?.3+.6*Math.abs(Math.sin(p.p)):.7;x.fill()}});
 if(mode==='net'){x.lineWidth=1;for(let i=0;i<P.length;i++){const a=P[i];for(let j=i+1;j<P.length;j++){const b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<125){x.globalAlpha=(1-d/125)*.35;x.strokeStyle=cols[0];x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}const d=Math.hypot(a.x-mx,a.y-my);if(d<170){x.globalAlpha=(1-d/170)*.7;x.strokeStyle=cols[2];x.beginPath();x.moveTo(a.x,a.y);x.lineTo(mx,my);x.stroke();a.x+=(mx-a.x)*.004;a.y+=(my-a.y)*.004}}}
 x.globalAlpha=1}
-function run(){const want=S.anim&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!D.hidden;if(want&&!running){running=true;requestAnimationFrame(frame)}else if(!want){running=false;x.clearRect(0,0,W,H)}}
+function run(){const want=S.anim&&S.t!=='daylight'&&window.__clHome!==false&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!D.hidden;if(want&&!running){running=true;requestAnimationFrame(frame)}else if(!want){running=false;x.clearRect(0,0,W,H)}}
 function apply(toast){const th=T.find(a=>a[0]===S.t);R.dataset.clt=S.t;mode=th[3];D.body.classList.toggle('cl-noorbs',!S.orbs);const m=D.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(R).getPropertyValue('--bg').trim();init();run();D.querySelectorAll('.cl-ts').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===S.t));if(toast)tip(th[1]+' theme · '+th[2])}
 let tt;function tip(m){const e=D.getElementById('clToast');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
 const btn=D.createElement('button');btn.id='clThemeBtn';btn.title='Themes (press T)';btn.setAttribute('aria-label','Open theme studio');btn.textContent='🎨';
 const pan=D.createElement('div');pan.id='clThemePanel';pan.hidden=true;
 pan.innerHTML='<h5>🎨 Theme Studio</h5><small>Pick a mood — colours, background and motion change together.</small><div class="cl-ts-grid">'+T.map(a=>`<button class="cl-ts" data-t="${a[0]}" aria-pressed="false"><i style="background:linear-gradient(120deg,${a[4].join(',')})"></i>${a[1]}<span>${a[2]}</span></button>`).join('')+'</div><label class="cl-tg">Animated background<input type="checkbox" id="clTA"></label><label class="cl-tg">Floating glow orbs<input type="checkbox" id="clTO"></label><label class="cl-tg"><span>Surprise me</span><button class="cl-ts" id="clTR" style="width:auto;padding:6px 12px">🎲 Random</button></label>';
 const toast=D.createElement('div');toast.id='clToast';
-D.body.append(btn,pan,toast);
+D.body.append(pan,toast);
 const set=t=>{S.t=t;save();apply(true)};
 const cyc=()=>set(T[(T.findIndex(a=>a[0]===S.t)+1)%T.length][0]);
 btn.onclick=()=>{pan.hidden=!pan.hidden};
@@ -7766,9 +7805,7 @@ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY},{passive:true});
 D.addEventListener('visibilitychange',run);addEventListener('resize',size);
 size();apply(false);
 })();
-</script>
-
-<script id="cl-logo">
+/* ---- cl-logo ---- */
 (function(){
 const D=document;
 const mark=id=>`<svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="${id}" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" style="stop-color:var(--g1,#22d3ee)"/><stop offset=".55" style="stop-color:var(--g2,#818cf8)"/><stop offset="1" style="stop-color:var(--g3,#e879f9)"/></linearGradient><clipPath id="${id}c"><circle cx="21" cy="21" r="10.5"/></clipPath></defs><rect x="1.5" y="1.5" width="45" height="45" rx="14" fill="#0a1030" stroke="url(#${id})" stroke-width="2"/><g class="lr"><circle cx="21" cy="21" r="14.5" fill="none" stroke="url(#${id})" stroke-width="1.6" stroke-dasharray="5 7" stroke-linecap="round" opacity=".7"/></g><circle cx="21" cy="21" r="10.5" fill="#0d1540" stroke="url(#${id})" stroke-width="3"/><path d="M21 15.5L15.8 25M21 15.5L26.2 25" stroke="url(#${id})" stroke-width="1.8" stroke-linecap="round" fill="none"/><circle class="lp" cx="21" cy="15.5" r="2.6" fill="#fff"/><circle cx="15.8" cy="25" r="2.2" fill="#a5b4fc"/><circle cx="26.2" cy="25" r="2.2" fill="#a5b4fc"/><path d="M29 29L38.5 38.5" stroke="url(#${id})" stroke-width="4.5" stroke-linecap="round"/><g clip-path="url(#${id}c)"><rect class="lg" x="12" y="8" width="5" height="26" fill="#fff" opacity="0" transform="rotate(20 21 21)"/></g></svg>`;
@@ -7787,46 +7824,13 @@ function icons(){
  D.querySelectorAll('link[rel~=icon],link[rel=apple-touch-icon],link[rel=manifest]').forEach(l=>l.remove());
  const add=(r,h,x)=>{const l=D.createElement('link');l.rel=r;l.href=h;if(x)l.type=x;D.head.appendChild(l)};
  add('icon',uri,'image/svg+xml');add('apple-touch-icon',uri);
- try{const m={name:'CodeLens Studio Pro',short_name:'CodeLens',display:'standalone',background_color:'#060913',theme_color:'#060913',start_url:'.',icons:[{src:uri,sizes:'any',type:'image/svg+xml',purpose:'any'}]};add('manifest',URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'})))}catch(e){}
+ try{const m={name:'CodeLens Studio Pro',short_name:'CodeLens',display:'standalone',background_color:'#060913',theme_color:'#060913',start_url:'.',icons:[{src:uri,sizes:'any',type:'image/svg+xml',purpose:'any'}]};add('manifest','data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m)))}catch(e){}
  [['mobile-web-app-capable','yes'],['apple-mobile-web-app-capable','yes'],['apple-mobile-web-app-status-bar-style','black-translucent'],['format-detection','telephone=no']].forEach(([n,c])=>{if(!D.querySelector('meta[name="'+n+'"]')){const m=D.createElement('meta');m.name=n;m.content=c;D.head.appendChild(m)}});
 }
-brand();place();icons();
-setTimeout(()=>{brand();place()},300);
+brand();icons();
+setTimeout(brand,300);
 })();
-</script>
-
-<script id="cl-themeicon-js">
-(function(){
-const b=document.getElementById('clThemeBtn');if(!b)return;
-const ico='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 100 18c1.4 0 2.1-.9 2.1-1.9 0-.5-.2-.9-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17.5a3.5 3.5 0 003.5-3.5C21 6.6 17 3 12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.6" cy="11.4" r="1.5" fill="var(--g1)"/><circle cx="10.4" cy="7.4" r="1.5" fill="var(--g2)"/><circle cx="15.2" cy="7.4" r="1.5" fill="var(--g3)"/></svg>';
-b.innerHTML=ico+'<span class="ct-lbl">Theme</span><i class="ct-dot"></i>';
-b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');
-const p=document.getElementById('clThemePanel');
-if(p){const h=p.querySelector('h5');if(h)h.innerHTML=ico+'Theme Studio';
- const sync=()=>b.setAttribute('aria-expanded',String(!p.hidden));
- new MutationObserver(sync).observe(p,{attributes:true,attributeFilter:['hidden']});sync()}
-})();
-</script>
-
-<script id="cl-themefix-js">
-(function(){
-const D=document,p=D.getElementById('clThemePanel');
-const all=[...D.querySelectorAll('#clThemeBtn')];
-const orig=all.find(b=>b.closest('.cl-nav-actions'));
-all.forEach(b=>{if(b!==orig)b.remove()});            /* drop the floating duplicate */
-if(!orig||!p)return;
-const b=orig.cloneNode(false);orig.replaceWith(b);    /* strip the old handlers, keep its slot in the header */
-const ico='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:22px;height:22px;flex:none"><path d="M12 3a9 9 0 100 18c1.4 0 2.1-.9 2.1-1.9 0-.5-.2-.9-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1 .8-1.8 1.8-1.8H17.5a3.5 3.5 0 003.5-3.5C21 6.6 17 3 12 3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.6" cy="11.4" r="1.5" fill="var(--g1)"/><circle cx="10.4" cy="7.4" r="1.5" fill="var(--g2)"/><circle cx="15.2" cy="7.4" r="1.5" fill="var(--g3)"/></svg>';
-b.innerHTML=ico+'<span class="ct-lbl">Theme</span><i class="ct-dot"></i>';
-b.title='Theme Studio (press T)';b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded',String(!p.hidden));
-b.addEventListener('pointerdown',e=>e.stopPropagation());
-b.addEventListener('click',()=>{p.hidden=!p.hidden});
-new MutationObserver(()=>b.setAttribute('aria-expanded',String(!p.hidden))).observe(p,{attributes:true,attributeFilter:['hidden']});
-const h=p.querySelector('h5');if(h)h.innerHTML=ico+'Theme Studio';
-})();
-</script>
-
-<script id="cl-themefix2-js">
+/* ---- cl-themefix2-js ---- */
 (function(){
 const D=document,p=D.getElementById('clThemePanel');if(!p)return;
 D.querySelectorAll('#clThemeBtn').forEach(x=>x.remove());
@@ -7843,8 +7847,30 @@ const h=p.querySelector('h5');if(h)h.innerHTML=ico+'Theme Studio';
 function route(){const home=!location.hash||location.hash==='#'||location.hash==='#home';b.classList.toggle('cl-off',!home);if(!home)p.hidden=true}
 addEventListener('hashchange',route);route();
 })();
+/* ---- final fixes (js) ---- */
+(function(){
+const D=document,R=D.documentElement;
+/* 1. theme button belongs to the nav-actions group (next to Jump / progress) */
+function group(){const a=D.querySelector('.cl-nav-actions'),b=D.getElementById('clThemeBtn');if(a&&b&&b.parentNode!==a){const pill=a.querySelector('#clNavProgress');pill?a.insertBefore(b,pill):a.appendChild(b)}}
+group();setTimeout(group,400);setTimeout(group,1500);
+/* 2. background animation only on the Overview page, and in sync with the route */
+function home(){return !location.hash||location.hash==='#'||location.hash==='#home'}
+function sync(){window.__clHome=home();D.dispatchEvent(new Event('visibilitychange'))}
+addEventListener('hashchange',sync);sync();
+/* 3. theme swatches inside the lab menu and lesson sidebar (theme can be changed anywhere) */
+const COL={aurora:['#22d3ee','#e879f9'],sunset:['#fb923c','#c026d3'],matrix:['#4ade80','#22d3ee'],ocean:['#38bdf8','#2dd4bf'],graphite:['#f1f5f9','#94a3b8'],daylight:['#0ea5e9','#6366f1']};
+function strip(){const w=D.createElement('div');w.className='cl-swatches';w.innerHTML='<span>Theme</span>'+Object.keys(COL).map(k=>`<button class="cl-sw" data-t="${k}" title="${k}" aria-label="${k} theme" aria-pressed="${R.dataset.clt===k}" style="background:linear-gradient(135deg,${COL[k][0]},${COL[k][1]})"></button>`).join('');
+ w.addEventListener('click',e=>{const b=e.target.closest('.cl-sw');if(!b)return;const t=D.querySelector('#clThemePanel .cl-ts[data-t="'+b.dataset.t+'"]');t&&t.click();D.querySelectorAll('.cl-sw').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===R.dataset.clt))});return w}
+function mount(){const t=[D.getElementById('sgMenu'),D.querySelector('.cl-study-side')];t.forEach(h=>{if(h&&!h.querySelector('.cl-swatches'))h.appendChild(strip())})}
+mount();new MutationObserver(mount).observe(D.body,{childList:true,subtree:true});
+new MutationObserver(()=>D.querySelectorAll('.cl-sw').forEach(x=>x.setAttribute('aria-pressed',x.dataset.t===R.dataset.clt))).observe(R,{attributes:true,attributeFilter:['data-clt']});
+/* 4. keyboard: focus moves into the panel, Tab stays inside, Esc returns focus to the button */
+const p=D.getElementById('clThemePanel');
+if(p){p.setAttribute('role','dialog');p.setAttribute('aria-label','Theme Studio');
+ new MutationObserver(()=>{const b=D.getElementById('clThemeBtn');if(!p.hidden){setTimeout(()=>(p.querySelector('.cl-ts[aria-pressed=true]')||p.querySelector('.cl-ts')).focus(),60)}else if(p.contains(D.activeElement)&&b)b.focus()}).observe(p,{attributes:true,attributeFilter:['hidden']});
+ p.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...p.querySelectorAll('button,input')].filter(x=>x.offsetParent);const i=f.indexOf(D.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}})}
+})();
 document.documentElement.classList.remove('cl-booting');
 </script>
-
 </body>
 </html>
